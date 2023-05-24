@@ -1,1 +1,1 @@
-Welcome to the Blok-tech wiki!
+Welcome to the blok-tech-wiki wiki!
