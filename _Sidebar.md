@@ -1,5 +1,5 @@
 ## Concept
-* [Ideas & Concept](https://github.com/D0nnaz/blok-tech-wiki/wiki/Ideas-&-concept)
+* [Ideas & Concept](https://github.com/D0nnaz/blok-tech/wiki/Ideas-&-concept)
 * [Target Audience](https://github.com/D0nnaz/blok-tech-wiki/wiki/Target-Audience)
 * [Job Stories](https://github.com/D0nnaz/blok-tech-wiki/wiki/Job-Stories)
 * [Requirements](https://github.com/D0nnaz/blok-tech-wiki/wiki/Requirement-list-goed)
