@@ -12,7 +12,7 @@ Dit is WhatsApp. Het ziet er niet uit, maar het werkt wel.
 ![Schermafbeelding 2023-04-22 om 22 15 54](https://user-images.githubusercontent.com/92280247/233805064-fb9a676e-8812-4721-83e4-fba0682e94f9.png)
 Dit is Discord.
 
-
+Iets wat ik wel anders wil doen in mijn applicatie is duidelijk maken waarom er minder functionaliteiten zijn of er lelijker uitziet. Ik wil iets van een duidelijke melding dat de JS aangezet moet worden. 
 ***
 
 
