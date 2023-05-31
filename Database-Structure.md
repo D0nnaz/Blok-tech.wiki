@@ -24,15 +24,24 @@ De data types die ik gebruik zijn: <br>
 >   "password": "b0$vwMQ2EBJdBZqeSDG80Gl1ufQxDsnnjJXVNBqrXSMlRzABVqjvIUx6"<br>
 > }<br>
 
-**Messages:** <br>
-> {<br>
->   "_id": "646d18adcaef66003ce4edc4",<br>
->   "content": "Hoi",<br>
->   "chatName": "Mandarin",<br>
->   "sender": "Nina",<br>
->   "timestamp": 1684871341758,<br>
->   "read": true<br>
-> }<br>
+**Messages (text):** <br>
+> _id: ObjectId('6476a6a80b539793350e9dee') <br>
+> content: "Καλά, ευχαριστώ	" <br>
+> isGif: false <br>
+> chatName: "Greek" <br>
+> sender: "Nina" <br>
+> timestamp: 1685497512340 <br>
+> read: false <br>
+
+**Messages (gif):** <br>
+> _id: ObjectId('6476a6660b539793350e9deb') <br>
+> content: "https://media4.giphy.com/media/lN8uGegLtwtjFUGI7F/200w.gif?cid=64c2b28…" <br>
+> isGif: true <br>
+> chatName: "Greek" <br>
+> sender: "Deniz" <br>
+> timestamp: 1685497446984 <br>
+> read: true <br>
+
 
 ### Did you use multiple collections?
 Ja, users en messages.
