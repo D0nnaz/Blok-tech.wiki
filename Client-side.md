@@ -30,6 +30,20 @@
 8. Audio
    * Functie die hello-audio afspeelt als er op het element met de id "click-me" wordt geklikt. 
 
+9. Gif.  
+* Functie getGifs(): Haalt GIFs op en toont ze op de pagina op basis van de zoekterm van de gebruiker. Het maakt een API-verzoek naar Giphy met behulp van de zoekterm en de API-sleutel. Vervolgens worden de ontvangen GIFs weergegeven in een container op de pagina.
+
+* Functie sendGifMessage(gifUrl): Verzendt een GIF-bericht naar de server via een socketverbinding. De GIF-URL wordt als inhoud van het bericht verzonden.
+
+* Functie closeGifMenu(): Sluit het GIF-menu door de inhoud van de GIF-container te verwijderen.
+
+* Functie gifBar(): Schakelt de zichtbaarheid van de GIF-invoerbalk in of uit op basis van de huidige weergavestijl.
+
+* Event Listeners: Een event listener is toegevoegd aan het element met ID "searchGif". Wanneer erop wordt geklikt, wordt de GIF-zoekactie geactiveerd door classes aan de bijbehorende elementen toe te voegen.
+Dezelfde event listener activeert ook de functie getGifs() om de GIFs op te halen en weer te geven.
+
+
+
 ### What features of ES6 are you using?
 1. Wat betreft de ES6 features gebruik in mijn client side:
 Variabele declareer ik met const en let.
