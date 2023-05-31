@@ -13,6 +13,16 @@ Dit is WhatsApp, het ziet er niet uit. Maar het werkt wel.
 Dit is Discord.
 
 
+
+In mijn chatfunctie wanneer JavaScript is ingeschakeld, kun je berichten verzenden en ontvangen die worden weergegeven op het scherm. Als JavaScript is uitgeschakeld, kan je nog steeds berichten sturen naar de server en die komen in de database terecht, alleen zie je die berichten op dat moment niet in beeld, omdat daar een waarschuwing staat dat je je JavaScript aan moet zetten. Als je dat doet komen alle eerder gestuurde berichten ook gewoon weer in beeld. 
+
+
+https://github.com/D0nnaz/Blok-tech/assets/92280247/ac76b9e8-faf8-419b-8be1-8aa078d8c748
+
+
+
+
+
 https://www.w3schools.com/tags/ref_httpmethods.asp
 https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API/Writing_WebSocket_client_applications#making_your_chat_application_work_without_javascript
 https://ktor.io/docs/creating-web-socket-chat.html#prerequisites
