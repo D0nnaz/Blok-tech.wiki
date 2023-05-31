@@ -22,4 +22,6 @@ Die gebruikt eigenlijk een enkele verbinding om continue stromen van gegevens va
 
 Ik koos voor Socket.IO API omdat het een betrouwbare API is om real-time chatfunctionaliteit te implementeren. Het is een populaire API, dus er is veel over te vinden en het is mogelijk om vragen te stellen aan de community. Verder is de "rooms" functionaliteit erg handig, zo kan je clients in verschillende rooms/ kanalen organiseren en heb je dus een berichten sturen naar bepaalde clients. Ook zijn er namespaces, je kunt onderwerpen scheiden met namespaces en rooms daar voor aanmaken. Verder heb ik ook voor deze gekozen, omdat Ivo dit mij aangeraden heeft.
 
-Een paar van de bovenstaande ga ik nog toepassen als het goed gaat en ik daar tijd voor heb. Denk aan een webRTC voor audio- en videostreamen en een web Notifications voor de meldingen.
+Later heb ik besloten om een third party data API te gebruiken, namelijk de Giphy API. Van alle API's voor gifjes is de verreweg de bekendste en is er ook het meeste over te vinden. Met een API-sleutel kan je HTTP-verzoeken naar de GIPHY API sturen. Je kan bijvoorbeeld een zoekopdracht naar de API sturen met een specifieke trefwoordparameter en de API retourneert een lijst met relevante GIF's. Ontwikkelaars kunnen de ontvangen JSON-respons verwerken en de URL's van de GIF's gebruiken om ze weer te geven in hun applicaties.
+
+Een paar van de eerder genoemde ga ik nog toepassen als het goed gaat en ik daar tijd voor heb. Denk aan een webRTC voor audio- en videostreamen en een web Notifications voor de meldingen. 
