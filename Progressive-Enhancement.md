@@ -16,7 +16,7 @@ Iets wat ik wel anders wil doen in mijn applicatie is duidelijk maken waarom er 
 ***
 
 
-In mijn chatfunctie wanneer JavaScript is ingeschakeld, kun je berichten verzenden en ontvangen die worden weergegeven op het scherm. Als JavaScript is uitgeschakeld, kan je nog steeds berichten sturen naar de server en die komen in de database terecht, alleen zie je die berichten op dat moment niet in beeld, omdat daar een waarschuwing staat dat je je JavaScript aan moet zetten. Als je dat doet komen alle eerder gestuurde berichten ook gewoon weer in beeld. 
+In mijn chatfunctie wanneer JavaScript is ingeschakeld, kun je berichten verzenden en ontvangen die worden weergegeven op het scherm. Als JavaScript is uitgeschakeld, kan je nog steeds berichten sturen naar de server en die komen in de database terecht, alleen zie je die berichten op dat moment niet in beeld, omdat daar een waarschuwing staat dat je je JavaScript aan moet zetten. Als je dat doet komen alle eerder gestuurde berichten ook gewoon weer in beeld. Voor de rest werkt de login feature en de rest van de app precies hetzelfde zonder JavaScript. Als de CSS uit staat werkt ook alles nog, alleen ziet het er uiteraard niet zo mooi uit. 
 
 
 https://github.com/D0nnaz/Blok-tech/assets/92280247/ac76b9e8-faf8-419b-8be1-8aa078d8c748
